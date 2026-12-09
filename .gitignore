@@ -44,3 +44,6 @@ yarn-error.*
 # local module build outputs and build logs
 modules/*/android/build/
 build*.log
+
+# build logs
+*.log
